@@ -146,6 +146,7 @@ This is a sibling to [Israeli AI Tools & Ecosystem](https://github.com/danielros
 | Index | Description |
 |---|---|
 | [Israeli AI Tools & Ecosystem](https://github.com/danielrosehill/Israeli-AI-Tools-And-Ecosystem) | AI-native projects: agents, agent skills, MCP servers, Hebrew language resources, communities, and ecosystem map. |
+| [Israel Open Data Resources](https://github.com/danielrosehill/Israel-Open-Data-Resources) | Open-data focused index — government catalogues, scrapers, parsers, and MCP servers wrapping Israeli open data; includes a snapshot of data.gov.il (1,194 datasets) with an English index. |
 | [Awesome Red Alerts](https://github.com/danielrosehill/Awesome-Red-Alerts) | Curated index of red alert (צבע אדום) civilian notification projects for Israel. |
 | [Home Assistant Index](https://github.com/danielrosehill/Home-Assistant-Index) | Index of Home Assistant projects, integrations, and automations — including Israeli-specific components. |
 | [Awesome Open Source Israel](https://github.com/lirantal/awesome-opensource-israel) | Broader awesome list of open source projects created by Israeli developers. |
