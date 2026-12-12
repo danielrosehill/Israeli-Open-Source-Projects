@@ -84,6 +84,7 @@ This is a sibling to [Israeli AI Tools & Ecosystem](https://github.com/danielros
 | [IsraTV](https://github.com/BitBOY21/IsraTV-app-android-Israel-IPTV) | Android Jetpack Compose IPTV app for watching Israeli TV channels live with PiP | ![](https://img.shields.io/github/stars/BitBOY21/IsraTV-app-android-Israel-IPTV?style=social) |
 | [News](https://github.com/avivlevi/news) | Israeli news aggregator pulling top articles from Ynet, N12, Israel Hayom and C14 and clustering similar topics | ![](https://img.shields.io/github/stars/avivlevi/news?style=social) |
 | [Israel & AI News Dashboard](https://github.com/avivbaramamirim-crypto/news-dashboard) | Automated public dashboard aggregating Israel and AI news | ![](https://img.shields.io/github/stars/avivbaramamirim-crypto/news-dashboard?style=social) |
+| [Patefona](https://github.com/sipyourdrink-ltd/patefona) | Streams 78 rpm recordings paired with scenes from novels and simulates late-1940s television | ![](https://img.shields.io/github/stars/sipyourdrink-ltd/patefona?style=social) |
 
 ## Real Estate
 
