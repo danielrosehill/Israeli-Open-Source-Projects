@@ -62,6 +62,7 @@ This is a sibling to [Israeli AI Tools & Ecosystem](https://github.com/danielros
 | [TaxMaster](https://github.com/harelringel/TaxMaster) | Israeli tax optimizer comparing tax strategies with real-time calculations | ![](https://img.shields.io/github/stars/harelringel/TaxMaster?style=social) |
 | [YNAB Israel Consolidator](https://github.com/Shai2u/ynab-israel-consolidator) | Python pipeline normalizing Israeli bank and credit-card exports and reconciling them with YNAB via rule-based matching | ![](https://img.shields.io/github/stars/Shai2u/ynab-israel-consolidator?style=social) |
 | [Portfolio Dashboard](https://github.com/RBenhGit/Portfolio-Dashboard) | Streamlit investment portfolio dashboard for IBI broker reconstructing multi-market portfolios from Hebrew transaction exports | ![](https://img.shields.io/github/stars/RBenhGit/Portfolio-Dashboard?style=social) |
+| [Out of Minus](https://github.com/vogelmy/out-of-minus) | Local family finance dashboard combining Israeli and US accounts, with monthly cash flow, budgets, and a loan payoff planner | ![](https://img.shields.io/github/stars/vogelmy/out-of-minus?style=social) |
 
 ## Government & Open Data
 
